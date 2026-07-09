@@ -1,0 +1,248 @@
+{
+  "name": "Simple Image Generator",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "carousel",
+        "responseMode": "responseNode",
+        "options": {
+          "cors": true
+        }
+      },
+      "id": "e0bfa9c3-bc9b-43d9-95e2-6cfdf4867df3",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = items[0].json.body;\nconst systemPrompt = body.systemPrompt || `You are an expert visual creative director. Generate a highly detailed image generation prompt from the user's topic.`;\n\nconst userPrompt = `Topic: ${body.topic}`;\n\nreturn [{\n  json: {\n    api_payload: {\n      model: \"o3-mini\",\n      messages: [\n        { role: \"developer\", content: systemPrompt },\n        { role: \"user\", content: userPrompt }\n      ]\n    },\n    original_topic: body.topic\n  }\n}];"
+      },
+      "id": "1ad3c14a-5cb3-42e1-a08b-ecbb90352ef2",
+      "name": "Prepare Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_OPENAI_API_KEY"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.api_payload) }}",
+        "options": {}
+      },
+      "id": "a908d0ea-127b-4bb2-b5e1-2b0e77d0a2fe",
+      "name": "Call o3-mini",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const responseText = items[0].json.choices[0].message.content;\n\n// Extract Slide 1 content first (or fallback to the whole text)\nlet slide1Text = responseText;\nconst slide1Match = responseText.match(/(?:SLIDE\\s+1|SLIDE\\s+ONE)[\\s\\S]*?(?=(?:SLIDE\\s+2|SLIDE\\s+TWO|$))/i);\nif (slide1Match) {\n  slide1Text = slide1Match[0];\n}\n\n// Extract fields helper\nconst extractField = (text, fieldName, nextFields) => {\n  const pattern = new RegExp(`${fieldName}:\\\\s*([\\\\s\\\\S]*?)(?=(?:${nextFields.join('|')}|$))`, 'i');\n  const match = text.match(pattern);\n  return match ? match[1].trim() : '';\n};\n\nconst allFields = ['STYLE', 'TITLE', 'BODY', 'VISUAL', 'COMPOSITION', 'TYPOGRAPHY', 'COLOR DIRECTION', 'FOOTER'];\n\nconst style = extractField(slide1Text, 'STYLE', allFields.filter(f => f !== 'STYLE'));\nconst visual = extractField(slide1Text, 'VISUAL', allFields.filter(f => f !== 'VISUAL'));\nconst composition = extractField(slide1Text, 'COMPOSITION', allFields.filter(f => f !== 'COMPOSITION'));\nconst colors = extractField(slide1Text, 'COLOR DIRECTION', allFields.filter(f => f !== 'COLOR DIRECTION'));\n\n// Assemble rich prompt\nlet richPrompt = '';\nif (style) {\n  richPrompt += `Style: ${style}. `;\n}\nif (visual) {\n  richPrompt += `${visual} `;\n}\nif (composition) {\n  richPrompt += `Composition/Layout: ${composition}. `;\n}\nif (colors) {\n  richPrompt += `Color Palette and Mood: ${colors}. `;\n}\n\nrichPrompt = richPrompt.replace(/\\\\s+/g, ' ').trim();\n\nif (!richPrompt) {\n  richPrompt = responseText.trim();\n}\n\nconst originalTopic = $('Prepare Payload').first().json.original_topic;\n\nreturn [{\n  json: {\n    image_prompt: richPrompt,\n    topic: originalTopic\n  }\n}];"
+      },
+      "id": "4b68e999-5bb8-4fa3-9ce3-92f7e02582fb",
+      "name": "Parse Visual Prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        700,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/generations",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_OPENAI_API_KEY"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: \"gpt-image-2\", prompt: $json.image_prompt, n: 1, size: $('Webhook').first().json.body.size || \"1024x1024\", quality: $('Webhook').first().json.body.quality || \"auto\" }) }}",
+        "options": {}
+      },
+      "id": "b1c2d3e4-f5a6-7890-abcd-ef1234567890",
+      "name": "Call gpt-image-2",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        900,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const b64 = items[0].json.data[0].b64_json;\nconst buffer = Buffer.from(b64, 'base64');\nconst topic = $('Parse Visual Prompt').first().json.topic || 'image';\nconst safe = topic.replace(/[^a-zA-Z0-9\\s]/g, '').replace(/\\s+/g, '_').substring(0, 40);\nconst date = new Date().toISOString().split('T')[0];\nconst fileName = `${safe}_${date}.png`;\n\nreturn [{\n  json: {\n    fileName: fileName,\n    topic: topic\n  },\n  binary: {\n    data: await this.helpers.prepareBinaryData(buffer, fileName, 'image/png')\n  }\n}];"
+      },
+      "id": "c3d4e5f6-a7b8-9012-cdef-345678901234",
+      "name": "Convert to Binary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "name": "={{ $json.fileName }}",
+        "folderId": "YOUR_GDRIVE_FOLDER_ID",
+        "options": {}
+      },
+      "id": "4da4f7c1-ca3d-4cde-bd4d-5872df0d5718",
+      "name": "Upload to Drive",
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        1300,
+        300
+      ],
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "your-google-drive-credential-id",
+          "name": "Google Drive Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ success: true, image_b64: $('Call gpt-image-2').first().json.data[0].b64_json || '', image_url: $('Call gpt-image-2').first().json.data[0].url || '', drive_link: $json.webViewLink || '', drive_file_name: $json.name || '', prompt_used: $('Parse Visual Prompt').first().json.image_prompt, topic: $('Parse Visual Prompt').first().json.topic }) }}",
+        "options": {}
+      },
+      "id": "180ca6c1-a20c-4fa2-bf42-cbbfcfd867c4",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1500,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Prepare Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Payload": {
+      "main": [
+        [
+          {
+            "node": "Call o3-mini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call o3-mini": {
+      "main": [
+        [
+          {
+            "node": "Parse Visual Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Visual Prompt": {
+      "main": [
+        [
+          {
+            "node": "Call gpt-image-2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call gpt-image-2": {
+      "main": [
+        [
+          {
+            "node": "Convert to Binary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to Binary": {
+      "main": [
+        [
+          {
+            "node": "Upload to Drive",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload to Drive": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "v2-simplified-2026-06-03",
+  "id": "1",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

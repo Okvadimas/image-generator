@@ -1,0 +1,21 @@
+# Ignore all files in n8n_data except workflow.json
+n8n_data/*
+!n8n_data/workflow.json
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Local env configs
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db

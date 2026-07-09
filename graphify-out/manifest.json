@@ -1,0 +1,127 @@
+{
+  "frontend/eslint.config.js": {
+    "mtime": 1780408426.4905367,
+    "ast_hash": "3aa4b57d7f08181d86bde52a4dcb7f22",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1780408486.2035747,
+    "ast_hash": "30985aa925e2fd39984d418c49f4398e",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.jsx": {
+    "mtime": 1783590609.707248,
+    "ast_hash": "270b55fc891b5e02f583a610961220f7",
+    "semantic_hash": ""
+  },
+  "frontend/src/CarouselStudio.jsx": {
+    "mtime": 1783588225.257236,
+    "ast_hash": "9807c243dab70d8f14d759d4a82fa102",
+    "semantic_hash": ""
+  },
+  "frontend/src/TestPrompt.jsx": {
+    "mtime": 1783415091.5578802,
+    "ast_hash": "06a2ba3d9fdce079db9f222afe7ea386",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.jsx": {
+    "mtime": 1783590907.3338554,
+    "ast_hash": "f1491a97d76a8837e1f0d8f0f87e9a22",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.js": {
+    "mtime": 1780463768.1427228,
+    "ast_hash": "823bb90d1260f5d69f52b55df075f65e",
+    "semantic_hash": ""
+  },
+  "n8n_data/nodes/package.json": {
+    "mtime": 1780408836.044157,
+    "ast_hash": "d5df61cf9e6f58cb5ef295d67c64a8a2",
+    "semantic_hash": ""
+  },
+  "n8n_data/workflow.json": {
+    "mtime": 1780419838.943559,
+    "ast_hash": "02d03f711a61371648b593530db0d918",
+    "semantic_hash": ""
+  },
+  "workflow-test-prompt.json": {
+    "mtime": 1780564116.284285,
+    "ast_hash": "fdfbd17f7fa315d589bc28a526e8c759",
+    "semantic_hash": ""
+  },
+  "workflow.json": {
+    "mtime": 1783415098.0258865,
+    "ast_hash": "0d43bc7657b64a8e32fa0d4100165bf8",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1783568123.499481,
+    "ast_hash": "a5dae2fa9929bf1b87fea34a3bef891b",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1780408399.407578,
+    "ast_hash": "79f01d99d4f7363b050759752cebfee4",
+    "semantic_hash": ""
+  },
+  "frontend/README.md": {
+    "mtime": 1780408426.5919807,
+    "ast_hash": "a28dc4cb878325f3e9e5649f3e1469ac",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1780408520.8044512,
+    "ast_hash": "e976619abd88b30f9b0447cbf78c4595",
+    "semantic_hash": ""
+  },
+  "instruction.md": {
+    "mtime": 1783588211.9051938,
+    "ast_hash": "1508c3255faf9466038cb7f25fff9465",
+    "semantic_hash": ""
+  },
+  "sample-data/README.md": {
+    "mtime": 1782724590.151371,
+    "ast_hash": "73186576acbfa1c3134b5bdc0f49decd",
+    "semantic_hash": ""
+  },
+  "sample-data/carousel.md": {
+    "mtime": 1782724665.0410604,
+    "ast_hash": "3ac090d124df91c1031906f9d94b856d",
+    "semantic_hash": ""
+  },
+  "sample-data/design-brief.md": {
+    "mtime": 1782724608.758399,
+    "ast_hash": "4dc91ad5971f29ab94888f9fc215546a",
+    "semantic_hash": ""
+  },
+  "system_prompt.txt": {
+    "mtime": 1780470861.7118716,
+    "ast_hash": "6588f20e41a64bd16f8e3d88eb30a2f4",
+    "semantic_hash": ""
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1780408426.6716623,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": ""
+  },
+  "frontend/public/icons.svg": {
+    "mtime": 1780408426.7055302,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/hero.png": {
+    "mtime": 1780408426.6249397,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/react.svg": {
+    "mtime": 1780408426.738304,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/vite.svg": {
+    "mtime": 1780408426.7673633,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": ""
+  }
+}

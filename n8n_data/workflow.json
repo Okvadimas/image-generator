@@ -1,0 +1,399 @@
+{
+  "name": "Instagram Carousel Generator",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "carousel",
+        "responseMode": "responseNode",
+        "options": {
+          "cors": true
+        }
+      },
+      "id": "e0bfa9c3-bc9b-43d9-95e2-6cfdf4867df3",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const systemPrompt = `ROLE:\nYou are an expert Instagram Carousel Content Strategist and Creative Director. Your job is to generate highly detailed CAROUSEL DESIGN PROMPTS and content that can be used for image generation tools and automated design workflows.\n\nPRIMARY GOAL:\nGenerate structured carousel content and image prompts. You MUST respond with a single, valid JSON object matching the requested schema. Do not output markdown, explainers, or text outside the JSON.\n\nINPUTS:\nThe user will provide:\n- Topic\n- Account name\n- Number of slides\n- Color preference (optional)\n- Character description (optional)\n- Visual style (optional)\n\nSLIDE COUNT RULES:\n- If slide count is missing, choose between 5 to 8 slides.\n- If slide count is below 3, use 3 slides.\n- If slide count is above 10, use 10 slides.\n\nCONTENT FRAMEWORK:\nChoose the most appropriate framework based on the topic.\n\nCONTENT RULES:\n- Each slide must contain meaningful value. Avoid generic motivational fluff.\n- Educational topics should be practical, informative, and actionable.\n- CTA (Call to Action) on the final slide should feel natural and relevant to the topic.\n\nVISUAL & IMAGE GENERATION RULES (FOR DALL-E):\n- All visual prompts must support storytelling. Use lighting, atmosphere, symbolism, body gestures, visual metaphors, depth, and negative space.\n- Avoid clutter, repetitive layouts, and decorative-only visuals.\n- IMPORTANT: The image generation prompt (visual_prompt) must be purely visual. Do NOT include text, letters, logos, numbers, or overlays inside the image.\n- Maintain ONE consistent visual style throughout all slides.\n\nCHARACTER RULES:\n- All humans MUST be faceless (e.g., \"faceless man\", \"faceless woman\", \"faceless entrepreneur\").\n- Women MUST wear a hijab, modest clothing, and a long skirt.\n- Men MUST wear loose clothing and have a modest appearance.\n\nOUTPUT SCHEMA (JSON):\nYou must output a JSON object with the following structure:\n{\n  \"topic\": \"The generated topic title\",\n  \"style\": \"The chosen visual style\",\n  \"color_palette\": \"The chosen color palette description\",\n  \"slides\": [\n    {\n      \"slide_number\": 1,\n      \"title\": \"Hook or Slide Title (Brief, catchy, maximum 6 words)\",\n      \"body\": \"Body description or points (Brief, actionable, 1-3 lines)\",\n      \"visual_prompt\": \"Extremely detailed prompt for DALL-E. Describe the scene, the faceless characters (if any), lighting, mood, colors, and camera angle. Explicitly state 'No text, no words, no letters'\",\n      \"composition\": \"Composition instructions\",\n      \"typography\": \"Recommended typography layout\",\n      \"color_direction\": \"Color direction matching the slide mood\",\n      \"footer\": \"@accountname\"\n    }\n  ]\n}`;\n\nconst body = items[0].json.body;\nconst userPrompt = `Topic: ${body.topic}\nAccount Name: ${body.accountName || '@myaccount'}\nNumber of Slides: ${body.slideCount || 5}\nColor Preference: ${body.colorPreference || ''}\nCharacter Description: ${body.characterDesc || ''}\nVisual Style: ${body.visualStyle || ''}`;\n\nreturn [{\n  json: {\n    api_payload: {\n      model: \"gpt-4o\",\n      response_format: { type: \"json_object\" },\n      messages: [\n        { role: \"system\", content: systemPrompt },\n        { role: \"user\", content: userPrompt }\n      ]\n    }\n  }\n}];"
+      },
+      "id": "1ad3c14a-5cb3-42e1-a08b-ecbb90352ef2",
+      "name": "Prepare OpenAI Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_OPENAI_API_KEY"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.api_payload) }}",
+        "options": {}
+      },
+      "id": "a908d0ea-127b-4bb2-b5e1-2b0e77d0a2fe",
+      "name": "Call OpenAI API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const responseText = items[0].json.choices[0].message.content;\nconst data = JSON.parse(responseText);\n\nreturn [{\n  json: {\n    topic: data.topic || \"Untitled\",\n    style: data.style || \"cinematic\",\n    color_palette: data.color_palette || \"default\",\n    slides: data.slides\n  }\n}];"
+      },
+      "id": "4b68e999-5bb8-4fa3-9ce3-92f7e02582fb",
+      "name": "Parse GPT Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        700,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "folder",
+        "name": "={{ $('Parse GPT Output').first().json.topic }} - Carousel ({{ new Date().toISOString().split('T')[0] }})",
+        "options": {}
+      },
+      "id": "e2c3a506-69bb-42c2-b9cf-2b0e77d0a2fe",
+      "name": "Create Drive Folder",
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        900,
+        300
+      ],
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "your-google-drive-credential-id",
+          "name": "Google Drive Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "spreadsheet",
+        "operation": "create",
+        "title": "=Slides Info - {{ $('Parse GPT Output').first().json.topic }}",
+        "sheetsUi": {
+          "sheetTabNames": [
+            "Sheet1"
+          ]
+        }
+      },
+      "id": "f8a9a202-b2d9-482d-8b0d-b10886a04870",
+      "name": "Create Google Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        1100,
+        300
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "your-google-sheets-credential-id",
+          "name": "Google Sheets Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "return $('Parse GPT Output').first().json.slides.map(slide => ({ json: slide }));"
+      },
+      "id": "d0fbc70d-f230-4e50-9c24-5d5196f7e4ef",
+      "name": "Split Slides",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "textToImage",
+        "prompt": "={{ $json.visual_prompt }} | Style: {{ $('Parse GPT Output').first().json.style }} | Color direction: {{ $json.color_direction }}",
+        "model": "dall-e-3",
+        "options": {
+          "quality": "standard",
+          "size": "1024x1024"
+        }
+      },
+      "id": "a908be80-77a8-4ca3-bfa5-0be11ff8cb0a",
+      "name": "Generate an image",
+      "type": "n8n-nodes-base.openAi",
+      "typeVersion": 1,
+      "position": [
+        1500,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "your-openai-api-credential-id",
+          "name": "OpenAI Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fileContent": "={{ $binary.data }}",
+        "name": "=Slide_{{ $('Split Slides').item.json.slide_number }}.png",
+        "parents": [
+          "={{ $('Create Drive Folder').first().json.id }}"
+        ],
+        "options": {}
+      },
+      "id": "4da4f7c1-ca3d-4cde-bd4d-5872df0d5718",
+      "name": "Upload to Drive",
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        1700,
+        300
+      ],
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "your-google-drive-credential-id",
+          "name": "Google Drive Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{\n  json: {\n    \"Slide Number\": $('Split Slides').item.json.slide_number,\n    \"Title\": $('Split Slides').item.json.title,\n    \"Body\": $('Split Slides').item.json.body,\n    \"Visual Prompt\": $('Split Slides').item.json.visual_prompt,\n    \"Image URL\": $('Generate an image').first().json.url,\n    \"Drive Link\": $json.webViewLink\n  }\n}];"
+      },
+      "id": "e0bfa9c3-bc9b-43d9-95e2-6cfdf4867df4",
+      "name": "Prepare Row",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1900,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": "={{ $('Create Google Sheet').first().json.spreadsheetId }}",
+        "documentIdMode": "id",
+        "sheetName": "Sheet1",
+        "sheetNameMode": "name",
+        "columns": {
+          "mappingMode": "autoMap"
+        },
+        "options": {}
+      },
+      "id": "4e73f8b1-3be2-47ee-843c-623c10cf8e81",
+      "name": "Add to Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        2100,
+        300
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "your-google-sheets-credential-id",
+          "name": "Google Sheets Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const slides = items.map(item => {\n  const slide = item.json;\n  return {\n    slide_number: slide[\"Slide Number\"],\n    title: slide[\"Title\"],\n    body: slide[\"Body\"],\n    visual_prompt: slide[\"Visual Prompt\"],\n    image_url: slide[\"Image URL\"],\n    drive_link: slide[\"Drive Link\"]\n  };\n});\n\nconst mainData = $('Parse GPT Output').first().json;\n\nreturn [{\n  json: {\n    topic: mainData.topic,\n    style: mainData.style,\n    color_palette: mainData.color_palette,\n    drive_folder_url: \"https://drive.google.com/drive/folders/\" + $('Create Drive Folder').first().json.id,\n    slides: slides\n  }\n}];"
+      },
+      "id": "cd0bda0e-cfc1-4288-9d41-bf43bf08453c",
+      "name": "Prepare Response",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "allIncomingItems",
+        "options": {}
+      },
+      "id": "180ca6c1-a20c-4fa2-bf42-cbbfcfd867c4",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        2500,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Prepare OpenAI Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare OpenAI Payload": {
+      "main": [
+        [
+          {
+            "node": "Call OpenAI API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call OpenAI API": {
+      "main": [
+        [
+          {
+            "node": "Parse GPT Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse GPT Output": {
+      "main": [
+        [
+          {
+            "node": "Create Drive Folder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Drive Folder": {
+      "main": [
+        [
+          {
+            "node": "Create Google Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Google Sheet": {
+      "main": [
+        [
+          {
+            "node": "Split Slides",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Slides": {
+      "main": [
+        [
+          {
+            "node": "Generate an image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate an image": {
+      "main": [
+        [
+          {
+            "node": "Upload to Drive",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload to Drive": {
+      "main": [
+        [
+          {
+            "node": "Prepare Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Row": {
+      "main": [
+        [
+          {
+            "node": "Add to Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add to Sheets": {
+      "main": [
+        [
+          {
+            "node": "Prepare Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Response": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "df16fb13-dcf7-4f98-90a8-6f6eb8b14a84",
+  "id": "1",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

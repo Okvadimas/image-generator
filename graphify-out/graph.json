@@ -1,0 +1,2754 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_eslint_config",
+      "community": 16,
+      "norm_label": "eslint.config.js"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_package",
+      "community": 3,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "frontend_package_name",
+      "community": 3,
+      "norm_label": "name"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "frontend_package_private",
+      "community": 3,
+      "norm_label": "private"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "frontend_package_version",
+      "community": 3,
+      "norm_label": "version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "frontend_package_type",
+      "community": 3,
+      "norm_label": "type"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "frontend_package_scripts",
+      "community": 3,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "frontend_package_scripts_dev",
+      "community": 3,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "frontend_package_scripts_build",
+      "community": 3,
+      "norm_label": "build"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "frontend_package_scripts_lint",
+      "community": 3,
+      "norm_label": "lint"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "frontend_package_scripts_preview",
+      "community": 3,
+      "norm_label": "preview"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "frontend_package_dependencies",
+      "community": 3,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "lucide-react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "frontend_package_dependencies_lucide_react",
+      "community": 3,
+      "norm_label": "lucide-react"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "frontend_package_dependencies_react",
+      "community": 3,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "frontend_package_dependencies_react_dom",
+      "community": 3,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies",
+      "community": 6,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@eslint/js",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_eslint_js",
+      "community": 6,
+      "norm_label": "@eslint/js"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_types_react",
+      "community": 6,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_types_react_dom",
+      "community": 6,
+      "norm_label": "@types/react-dom"
+    },
+    {
+      "label": "@vitejs/plugin-react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_vitejs_plugin_react",
+      "community": 6,
+      "norm_label": "@vitejs/plugin-react"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_eslint",
+      "community": 6,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-plugin-react-hooks",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_eslint_plugin_react_hooks",
+      "community": 6,
+      "norm_label": "eslint-plugin-react-hooks"
+    },
+    {
+      "label": "eslint-plugin-react-refresh",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_eslint_plugin_react_refresh",
+      "community": 6,
+      "norm_label": "eslint-plugin-react-refresh"
+    },
+    {
+      "label": "globals",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_globals",
+      "community": 6,
+      "norm_label": "globals"
+    },
+    {
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "frontend_package_devdependencies_vite",
+      "community": 6,
+      "norm_label": "vite"
+    },
+    {
+      "label": "App.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_app",
+      "community": 7,
+      "norm_label": "app.jsx"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_app_app",
+      "community": 7,
+      "norm_label": "app()"
+    },
+    {
+      "label": "CarouselStudio.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_carouselstudio",
+      "community": 7,
+      "norm_label": "carouselstudio.jsx"
+    },
+    {
+      "label": "FILE_SLOTS",
+      "file_type": "code",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "src_carouselstudio_file_slots",
+      "community": 7,
+      "norm_label": "file_slots"
+    },
+    {
+      "label": "VARIANT_STYLES",
+      "file_type": "code",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "src_carouselstudio_variant_styles",
+      "community": 7,
+      "norm_label": "variant_styles"
+    },
+    {
+      "label": "CarouselStudio()",
+      "file_type": "code",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "src_carouselstudio_carouselstudio",
+      "community": 7,
+      "norm_label": "carouselstudio()"
+    },
+    {
+      "label": "TestPrompt.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/TestPrompt.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_testprompt",
+      "community": 7,
+      "norm_label": "testprompt.jsx"
+    },
+    {
+      "label": "TestPrompt()",
+      "file_type": "code",
+      "source_file": "frontend/src/TestPrompt.jsx",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "src_testprompt_testprompt",
+      "community": 7,
+      "norm_label": "testprompt()"
+    },
+    {
+      "label": "main.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_main",
+      "community": 7,
+      "norm_label": "main.jsx"
+    },
+    {
+      "label": "Root()",
+      "file_type": "code",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "src_main_root",
+      "community": 7,
+      "norm_label": "root()"
+    },
+    {
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "frontend/vite.config.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_vite_config",
+      "community": 17,
+      "norm_label": "vite.config.js"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 1,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "InstaCarousel AI Studio - Local Automation Setup Guide",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "community": 1,
+      "norm_label": "instacarousel ai studio - local automation setup guide"
+    },
+    {
+      "label": "Prerequisites",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "readme_prerequisites",
+      "community": 1,
+      "norm_label": "prerequisites"
+    },
+    {
+      "label": "Step 1: Run n8n with Docker Compose",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "readme_step_1_run_n8n_with_docker_compose",
+      "community": 1,
+      "norm_label": "step 1: run n8n with docker compose"
+    },
+    {
+      "label": "Step 2: Run the React Web Frontend",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "readme_step_2_run_the_react_web_frontend",
+      "community": 1,
+      "norm_label": "step 2: run the react web frontend"
+    },
+    {
+      "label": "Step 3: Import the n8n Workflow",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "readme_step_3_import_the_n8n_workflow",
+      "community": 1,
+      "norm_label": "step 3: import the n8n workflow"
+    },
+    {
+      "label": "Step 4: Configure Credentials in n8n",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "readme_step_4_configure_credentials_in_n8n",
+      "community": 8,
+      "norm_label": "step 4: configure credentials in n8n"
+    },
+    {
+      "label": "1. OpenAI Node & API Key Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L59",
+      "_origin": "ast",
+      "id": "readme_1_openai_node_api_key_configuration",
+      "community": 8,
+      "norm_label": "1. openai node & api key configuration"
+    },
+    {
+      "label": "2. Google Sheets & Google Drive Nodes",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "readme_2_google_sheets_google_drive_nodes",
+      "community": 8,
+      "norm_label": "2. google sheets & google drive nodes"
+    },
+    {
+      "label": "Option A: Google Service Account (Recommended for local dev)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "readme_option_a_google_service_account_recommended_for_local_dev",
+      "community": 8,
+      "norm_label": "option a: google service account (recommended for local dev)"
+    },
+    {
+      "label": "Option B: Google OAuth2 (OAuth Client ID)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L77",
+      "_origin": "ast",
+      "id": "readme_option_b_google_oauth2_oauth_client_id",
+      "community": 8,
+      "norm_label": "option b: google oauth2 (oauth client id)"
+    },
+    {
+      "label": "Step 5: Test the End-to-End Workflow",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "readme_step_5_test_the_end_to_end_workflow",
+      "community": 1,
+      "norm_label": "step 5: test the end-to-end workflow"
+    },
+    {
+      "label": "\ud83e\uddea Test Prompt Mode (NEW)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "readme_test_prompt_mode_new",
+      "community": 1,
+      "norm_label": "\ud83e\uddea test prompt mode (new)"
+    },
+    {
+      "label": "Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "readme_setup",
+      "community": 1,
+      "norm_label": "setup"
+    },
+    {
+      "label": "How It Works",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "readme_how_it_works",
+      "community": 1,
+      "norm_label": "how it works"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "_origin": "ast",
+      "id": "readme_usage",
+      "community": 1,
+      "norm_label": "usage"
+    },
+    {
+      "label": "\ud83c\udfa8 Carousel Studio Mode (NEW)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L124",
+      "_origin": "ast",
+      "id": "readme_carousel_studio_mode_new",
+      "community": 1,
+      "norm_label": "\ud83c\udfa8 carousel studio mode (new)"
+    },
+    {
+      "label": "Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "readme_setup_128",
+      "community": 1,
+      "norm_label": "setup"
+    },
+    {
+      "label": "How It Works",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "readme_how_it_works_135",
+      "community": 1,
+      "norm_label": "how it works"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L144",
+      "_origin": "ast",
+      "id": "readme_usage_144",
+      "community": 1,
+      "norm_label": "usage"
+    },
+    {
+      "label": "Defaults",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "readme_defaults",
+      "community": 1,
+      "norm_label": "defaults"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_readme",
+      "community": 10,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "React + Vite",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_readme_react_vite",
+      "community": 10,
+      "norm_label": "react + vite"
+    },
+    {
+      "label": "React Compiler",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "frontend_readme_react_compiler",
+      "community": 10,
+      "norm_label": "react compiler"
+    },
+    {
+      "label": "Expanding the ESLint configuration",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "frontend_readme_expanding_the_eslint_configuration",
+      "community": 10,
+      "norm_label": "expanding the eslint configuration"
+    },
+    {
+      "label": "instruction.md",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "instruction",
+      "community": 4,
+      "norm_label": "instruction.md"
+    },
+    {
+      "label": "ROLE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "instruction_role",
+      "community": 4,
+      "norm_label": "role"
+    },
+    {
+      "label": "INPUT",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "instruction_input",
+      "community": 4,
+      "norm_label": "input"
+    },
+    {
+      "label": "THINKING PROCESS",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L76",
+      "_origin": "ast",
+      "id": "instruction_thinking_process",
+      "community": 4,
+      "norm_label": "thinking process"
+    },
+    {
+      "label": "VISUAL THINKING",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L130",
+      "_origin": "ast",
+      "id": "instruction_visual_thinking",
+      "community": 4,
+      "norm_label": "visual thinking"
+    },
+    {
+      "label": "CREATIVE DIRECTION",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L184",
+      "_origin": "ast",
+      "id": "instruction_creative_direction",
+      "community": 4,
+      "norm_label": "creative direction"
+    },
+    {
+      "label": "STORY PRINCIPLE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "instruction_story_principle",
+      "community": 4,
+      "norm_label": "story principle"
+    },
+    {
+      "label": "VISUAL PRINCIPLE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L238",
+      "_origin": "ast",
+      "id": "instruction_visual_principle",
+      "community": 4,
+      "norm_label": "visual principle"
+    },
+    {
+      "label": "DESIGN PRINCIPLE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L260",
+      "_origin": "ast",
+      "id": "instruction_design_principle",
+      "community": 4,
+      "norm_label": "design principle"
+    },
+    {
+      "label": "LANGUAGE RULE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L270",
+      "_origin": "ast",
+      "id": "instruction_language_rule",
+      "community": 4,
+      "norm_label": "language rule"
+    },
+    {
+      "label": "BRANDING RULE",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L276",
+      "_origin": "ast",
+      "id": "instruction_branding_rule",
+      "community": 4,
+      "norm_label": "branding rule"
+    },
+    {
+      "label": "OUTPUT",
+      "file_type": "document",
+      "source_file": "instruction.md",
+      "source_location": "L284",
+      "_origin": "ast",
+      "id": "instruction_output",
+      "community": 4,
+      "norm_label": "output"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "sample_data_readme",
+      "community": 2,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Stok Selalu Selisih",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "sample_data_readme_stok_selalu_selisih",
+      "community": 2,
+      "norm_label": "stok selalu selisih"
+    },
+    {
+      "label": "Overview",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "sample_data_readme_overview",
+      "community": 2,
+      "norm_label": "overview"
+    },
+    {
+      "label": "Learning Objective",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "sample_data_readme_learning_objective",
+      "community": 2,
+      "norm_label": "learning objective"
+    },
+    {
+      "label": "Business Objective",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "sample_data_readme_business_objective",
+      "community": 2,
+      "norm_label": "business objective"
+    },
+    {
+      "label": "Target Audience",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "sample_data_readme_target_audience",
+      "community": 2,
+      "norm_label": "target audience"
+    },
+    {
+      "label": "Primary",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "sample_data_readme_primary",
+      "community": 2,
+      "norm_label": "primary"
+    },
+    {
+      "label": "Secondary",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L59",
+      "_origin": "ast",
+      "id": "sample_data_readme_secondary",
+      "community": 2,
+      "norm_label": "secondary"
+    },
+    {
+      "label": "Funnel",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "sample_data_readme_funnel",
+      "community": 2,
+      "norm_label": "funnel"
+    },
+    {
+      "label": "Pain Point",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "sample_data_readme_pain_point",
+      "community": 2,
+      "norm_label": "pain point"
+    },
+    {
+      "label": "Solution",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "sample_data_readme_solution",
+      "community": 2,
+      "norm_label": "solution"
+    },
+    {
+      "label": "CTA",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L94",
+      "_origin": "ast",
+      "id": "sample_data_readme_cta",
+      "community": 2,
+      "norm_label": "cta"
+    },
+    {
+      "label": "Related Feature",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "sample_data_readme_related_feature",
+      "community": 2,
+      "norm_label": "related feature"
+    },
+    {
+      "label": "Related Content",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "id": "sample_data_readme_related_content",
+      "community": 2,
+      "norm_label": "related content"
+    },
+    {
+      "label": "Repurpose Plan",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "sample_data_readme_repurpose_plan",
+      "community": 2,
+      "norm_label": "repurpose plan"
+    },
+    {
+      "label": "Production Checklist",
+      "file_type": "document",
+      "source_file": "sample-data/README.md",
+      "source_location": "L134",
+      "_origin": "ast",
+      "id": "sample_data_readme_production_checklist",
+      "community": 2,
+      "norm_label": "production checklist"
+    },
+    {
+      "label": "carousel.md",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "sample_data_carousel",
+      "community": 0,
+      "norm_label": "carousel.md"
+    },
+    {
+      "label": "Objective",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "sample_data_carousel_objective",
+      "community": 0,
+      "norm_label": "objective"
+    },
+    {
+      "label": "Target Audience",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "sample_data_carousel_target_audience",
+      "community": 0,
+      "norm_label": "target audience"
+    },
+    {
+      "label": "Hook",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "sample_data_carousel_hook",
+      "community": 0,
+      "norm_label": "hook"
+    },
+    {
+      "label": "Slide 1",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_1",
+      "community": 0,
+      "norm_label": "slide 1"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline",
+      "community": 0,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body",
+      "community": 0,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual",
+      "community": 0,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Designer Note",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "sample_data_carousel_designer_note",
+      "community": 0,
+      "norm_label": "designer note"
+    },
+    {
+      "label": "Slide 2",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_2",
+      "community": 0,
+      "norm_label": "slide 2"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L62",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_62",
+      "community": 0,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_66",
+      "community": 0,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_82",
+      "community": 0,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 3",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L90",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_3",
+      "community": 15,
+      "norm_label": "slide 3"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_92",
+      "community": 15,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L96",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_96",
+      "community": 15,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L112",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_112",
+      "community": 15,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 4",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_4",
+      "community": 9,
+      "norm_label": "slide 4"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L122",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_122",
+      "community": 9,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L126",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_126",
+      "community": 9,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L136",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_136",
+      "community": 9,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 5",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_5",
+      "community": 12,
+      "norm_label": "slide 5"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L148",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_148",
+      "community": 12,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_152",
+      "community": 12,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L168",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_168",
+      "community": 12,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 6",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L174",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_6",
+      "community": 13,
+      "norm_label": "slide 6"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L176",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_176",
+      "community": 13,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L180",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_180",
+      "community": 13,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L196",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_196",
+      "community": 13,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 7",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L202",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_7",
+      "community": 14,
+      "norm_label": "slide 7"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L204",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_204",
+      "community": 14,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L208",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_208",
+      "community": 14,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L220",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_220",
+      "community": 14,
+      "norm_label": "visual"
+    },
+    {
+      "label": "Slide 8",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L226",
+      "_origin": "ast",
+      "id": "sample_data_carousel_slide_8",
+      "community": 11,
+      "norm_label": "slide 8"
+    },
+    {
+      "label": "Headline",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L228",
+      "_origin": "ast",
+      "id": "sample_data_carousel_headline_228",
+      "community": 11,
+      "norm_label": "headline"
+    },
+    {
+      "label": "Body",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L232",
+      "_origin": "ast",
+      "id": "sample_data_carousel_body_232",
+      "community": 11,
+      "norm_label": "body"
+    },
+    {
+      "label": "Visual",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L246",
+      "_origin": "ast",
+      "id": "sample_data_carousel_visual_246",
+      "community": 11,
+      "norm_label": "visual"
+    },
+    {
+      "label": "CTA",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L256",
+      "_origin": "ast",
+      "id": "sample_data_carousel_cta",
+      "community": 0,
+      "norm_label": "cta"
+    },
+    {
+      "label": "Keywords",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L268",
+      "_origin": "ast",
+      "id": "sample_data_carousel_keywords",
+      "community": 0,
+      "norm_label": "keywords"
+    },
+    {
+      "label": "Success Metrics",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L281",
+      "_origin": "ast",
+      "id": "sample_data_carousel_success_metrics",
+      "community": 0,
+      "norm_label": "success metrics"
+    },
+    {
+      "label": "Repurpose",
+      "file_type": "document",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L293",
+      "_origin": "ast",
+      "id": "sample_data_carousel_repurpose",
+      "community": 0,
+      "norm_label": "repurpose"
+    },
+    {
+      "label": "design-brief.md",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "sample_data_design_brief",
+      "community": 5,
+      "norm_label": "design-brief.md"
+    },
+    {
+      "label": "Design Brief",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_design_brief",
+      "community": 5,
+      "norm_label": "design brief"
+    },
+    {
+      "label": "Tujuan Visual",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_tujuan_visual",
+      "community": 5,
+      "norm_label": "tujuan visual"
+    },
+    {
+      "label": "Style",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_style",
+      "community": 5,
+      "norm_label": "style"
+    },
+    {
+      "label": "Brand Color",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_brand_color",
+      "community": 5,
+      "norm_label": "brand color"
+    },
+    {
+      "label": "Typography",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_typography",
+      "community": 5,
+      "norm_label": "typography"
+    },
+    {
+      "label": "Icon",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_icon",
+      "community": 5,
+      "norm_label": "icon"
+    },
+    {
+      "label": "Illustration",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_illustration",
+      "community": 5,
+      "norm_label": "illustration"
+    },
+    {
+      "label": "Layout",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L95",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_layout",
+      "community": 5,
+      "norm_label": "layout"
+    },
+    {
+      "label": "Animation (untuk video)",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L115",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_animation_untuk_video",
+      "community": 5,
+      "norm_label": "animation (untuk video)"
+    },
+    {
+      "label": "Thumbnail",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L125",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_thumbnail",
+      "community": 5,
+      "norm_label": "thumbnail"
+    },
+    {
+      "label": "Designer Notes",
+      "file_type": "document",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "sample_data_design_brief_designer_notes",
+      "community": 5,
+      "norm_label": "designer notes"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_dependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_devdependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_name"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_private"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_scripts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package",
+      "target": "frontend_package_version"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_build"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_dev"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_lint"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_preview"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_lucide_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_dom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_plugin_react_hooks"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_plugin_react_refresh"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_globals"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react_dom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_vite"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_vitejs_plugin_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_app"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_carouselstudio",
+      "target": "src_carouselstudio_carouselstudio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_carouselstudio",
+      "target": "src_carouselstudio_file_slots"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/CarouselStudio.jsx",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_carouselstudio",
+      "target": "src_carouselstudio_variant_styles"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_carouselstudio"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_testprompt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/TestPrompt.jsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_testprompt",
+      "target": "src_testprompt_testprompt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_root"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme",
+      "target": "readme_instacarousel_ai_studio_local_automation_setup_guide"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_carousel_studio_mode_new"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_prerequisites"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_step_1_run_n8n_with_docker_compose"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_step_2_run_the_react_web_frontend"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_step_3_import_the_n8n_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_step_4_configure_credentials_in_n8n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_step_5_test_the_end_to_end_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_instacarousel_ai_studio_local_automation_setup_guide",
+      "target": "readme_test_prompt_mode_new"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_step_4_configure_credentials_in_n8n",
+      "target": "readme_1_openai_node_api_key_configuration"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_step_4_configure_credentials_in_n8n",
+      "target": "readme_2_google_sheets_google_drive_nodes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_2_google_sheets_google_drive_nodes",
+      "target": "readme_option_a_google_service_account_recommended_for_local_dev"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_2_google_sheets_google_drive_nodes",
+      "target": "readme_option_b_google_oauth2_oauth_client_id"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_test_prompt_mode_new",
+      "target": "readme_how_it_works"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_test_prompt_mode_new",
+      "target": "readme_setup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_test_prompt_mode_new",
+      "target": "readme_usage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_carousel_studio_mode_new",
+      "target": "readme_defaults"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_carousel_studio_mode_new",
+      "target": "readme_how_it_works_135"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L128",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_carousel_studio_mode_new",
+      "target": "readme_setup_128"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L144",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_carousel_studio_mode_new",
+      "target": "readme_usage_144"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_readme",
+      "target": "frontend_readme_react_vite"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/README.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_readme_react_vite",
+      "target": "frontend_readme_expanding_the_eslint_configuration"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/README.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "frontend_readme_react_vite",
+      "target": "frontend_readme_react_compiler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L276",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_branding_rule"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L184",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_creative_direction"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L260",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_design_principle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_input"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L270",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_language_rule"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L284",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_output"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_role"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L206",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_story_principle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_thinking_process"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L238",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_visual_principle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "instruction.md",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instruction",
+      "target": "instruction_visual_thinking"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_business_objective"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_cta"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_funnel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_learning_objective"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_pain_point"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_production_checklist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_related_content"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_related_feature"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_repurpose_plan"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_solution"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_stok_selalu_selisih"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme",
+      "target": "sample_data_readme_target_audience"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme_stok_selalu_selisih",
+      "target": "sample_data_readme_overview"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme_target_audience",
+      "target": "sample_data_readme_primary"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/README.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_readme_target_audience",
+      "target": "sample_data_readme_secondary"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L256",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_cta"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_hook"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L268",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_keywords"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_objective"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L293",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_repurpose"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_4"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L146",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_6"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_7"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L226",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_slide_8"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L281",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_success_metrics"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel",
+      "target": "sample_data_carousel_target_audience"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_1",
+      "target": "sample_data_carousel_headline"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline",
+      "target": "sample_data_carousel_body"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline",
+      "target": "sample_data_carousel_designer_note"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline",
+      "target": "sample_data_carousel_visual"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_2",
+      "target": "sample_data_carousel_headline_62"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_62",
+      "target": "sample_data_carousel_body_66"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_62",
+      "target": "sample_data_carousel_visual_82"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_3",
+      "target": "sample_data_carousel_headline_92"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_92",
+      "target": "sample_data_carousel_body_96"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_92",
+      "target": "sample_data_carousel_visual_112"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_4",
+      "target": "sample_data_carousel_headline_122"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L126",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_122",
+      "target": "sample_data_carousel_body_126"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L136",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_122",
+      "target": "sample_data_carousel_visual_136"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_5",
+      "target": "sample_data_carousel_headline_148"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_148",
+      "target": "sample_data_carousel_body_152"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L168",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_148",
+      "target": "sample_data_carousel_visual_168"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L176",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_6",
+      "target": "sample_data_carousel_headline_176"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_176",
+      "target": "sample_data_carousel_body_180"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L196",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_176",
+      "target": "sample_data_carousel_visual_196"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L204",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_7",
+      "target": "sample_data_carousel_headline_204"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L208",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_204",
+      "target": "sample_data_carousel_body_208"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L220",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_204",
+      "target": "sample_data_carousel_visual_220"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L228",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_slide_8",
+      "target": "sample_data_carousel_headline_228"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L232",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_228",
+      "target": "sample_data_carousel_body_232"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/carousel.md",
+      "source_location": "L246",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_carousel_headline_228",
+      "target": "sample_data_carousel_visual_246"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L115",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_animation_untuk_video"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_brand_color"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_design_brief"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_designer_notes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_icon"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_illustration"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L95",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_layout"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_style"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_thumbnail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief",
+      "target": "sample_data_design_brief_typography"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sample-data/design-brief.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sample_data_design_brief_design_brief",
+      "target": "sample_data_design_brief_tujuan_visual"
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "50fc7720d8fc0a036b4cff161ad57661e8917048"
+}
